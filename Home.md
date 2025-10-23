@@ -67,7 +67,7 @@ Professora(Yuri)
 |---|---|---|---|
 |1|Front-end Júnior|2 semanas|R$125,5|
 
-
+Reserva de contingencia: R$ 50,00.
 
 
 
